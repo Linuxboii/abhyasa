@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abhyasa"
+version = "1.0.0"
+description = "Generate labelled attack logs and score your detections against the ground truth"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Sushanth Kasturi" }]
+dependencies = []
+
+[project.scripts]
+abhyasa = "abhyasa.cli:main"
+
+[tool.setuptools]
+packages = ["abhyasa"]
